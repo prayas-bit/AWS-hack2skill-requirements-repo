@@ -195,7 +195,7 @@ Video Upload → Processing Queue → AI Analysis → Content Generation
 - **Time-series**: InfluxDB or TimescaleDB for analytics
 
 ### AI/ML
-- **LLMs**: OpenAI GPT-4, Anthropic Claude
+- **LLMs**: OpenAI GPT-4, Anthropic Claude, Self trained LLM
 - **Vision**: OpenAI Vision API, custom models
 - **Speech**: Whisper, Google Speech-to-Text
 - **Embeddings**: OpenAI Embeddings, Sentence Transformers
@@ -227,3 +227,4 @@ Video Upload → Processing Queue → AI Analysis → Content Generation
 - CDN for global media delivery
 - Microservices architecture for independent scaling
 - Event-driven architecture for loose coupling
+
