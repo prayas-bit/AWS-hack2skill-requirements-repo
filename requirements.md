@@ -33,9 +33,9 @@ AI-powered multi-platform content distribution and optimization platform for soc
 - Character limit compliance per platform
 - Emoji and formatting optimization
 
-### 5. A/B Testing & Viral Score Module
+### 5. AI Testing & Viral Score Module
 - Test multiple thumbnail and caption variants
-- Predict engagement potential (viral score)
+- Predict engagement potential (viral score) THROUGH TRAINED LLM
 - Performance-based optimization
 - Statistical significance tracking
 - Winner selection and auto-application
@@ -151,3 +151,4 @@ AI-powered multi-platform content distribution and optimization platform for soc
 - Direct messaging/community management
 - Podcast distribution
 - Payment processing for creators
+
